@@ -1,8 +1,0 @@
-#lang racket
-
-(import (rnrs))
-
-(define-syntax inc
-  (syntax-rules ()
-    ((_ x)
-     (set! x (+ x 1)))))
